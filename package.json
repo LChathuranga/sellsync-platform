@@ -1,0 +1,13 @@
+{
+  "name": "sellsync-platform",
+  "private": true,
+  "workspaces": [
+    "apps/*/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run -ws build",
+    "test": "npm run -ws test",
+    "lint": "npm run -ws lint"
+  }
+}

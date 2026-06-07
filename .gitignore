@@ -1,0 +1,3 @@
+# Ignore dependencies in all workspace packages/apps
+node_modules/
+**/node_modules/
